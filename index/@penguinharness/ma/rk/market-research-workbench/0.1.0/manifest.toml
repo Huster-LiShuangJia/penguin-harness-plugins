@@ -11,7 +11,7 @@ description_zh = "面向量化投研与策略复盘的本地无未来函数回�
 keywords = ["penguin-plugin", "workbench", "backtest", "quant", "market-research"]
 categories = ["office-productivity", "ai-app-development"]
 owners = ["Huster-LiShuangJia"]
-integrity = "sha512-JWtFN6twlZgjl0lXqogh9ThbOhIU6COObnU1YFhdBfOjn1/8eQ8zQk9TzeLsRAurCM5/OVIo7+c8uPW01HGQPg=="
+integrity = "sha512-Emw1CvxwtW9lDnowdLP9qpUxWAfYOkcS89VD+2SG360VBdNsRVQ0SZzOYM/lzVgO6avlFNZ83rmUgmxiWTu+uA=="
 
 [[channels]]
 kind = "github"

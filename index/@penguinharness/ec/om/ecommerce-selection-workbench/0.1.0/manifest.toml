@@ -4,14 +4,14 @@ description = "Import product operations and review datasets with row/column val
 authors = ["Huster-LiShuangJia <@Huster-LiShuangJia>"]
 license = "Apache-2.0"
 repository = "https://github.com/Prism-Shadow/penguin-harness-apps"
-homepage = "https://github.com/Huster-LiShuangJia/penguin-harness-apps/tree/b882cef1b9bae905a3322807de9ef7a2d2821a88/plugins/ecommerce-selection-workbench"
+homepage = "https://github.com/Huster-LiShuangJia/penguin-harness-apps/tree/f1be2977e1b8024f7fa4d08be6699c3aafb34963/plugins/ecommerce-selection-workbench"
 title = "AI E-Commerce Selection & Strategy"
 title_zh = "AI 电商选品与策略分析"
 description_zh = "导入商品经营表与用户评论并按行列自动校验，横向对比毛利、库存周转与促销保本增幅，并借助 Agent 生成可溯源至具体 SKU 指标与评论编号的痛点聚类、选品推荐与卖点文案。"
 keywords = ["penguin-plugin", "workbench", "ecommerce", "pricing", "product-selection"]
 categories = ["office-productivity", "ai-app-development"]
 owners = ["Huster-LiShuangJia"]
-integrity = "sha512-Dl5QqNCibZovNPAKE/vCZXXRXzNvfGxdZNLWAp1r0Vp8XKLfqLAPwl1xvTbFVX2cycKLfSdIfn3JeiElUvbk1g=="
+integrity = "sha512-a6mRpCt6xtTTtdIkHqePMQx+BtervQpgGARdguYYbfcA3v+men/6kmTOamkUo57mNHudGbZk1QwuKNkJSsI/Kg=="
 
 [[channels]]
 kind = "github"

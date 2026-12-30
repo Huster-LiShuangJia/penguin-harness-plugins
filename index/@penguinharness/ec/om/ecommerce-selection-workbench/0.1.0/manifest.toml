@@ -11,7 +11,7 @@ description_zh = "导入商品经营表与用户评论并按行列自动校验�
 keywords = ["penguin-plugin", "workbench", "ecommerce", "pricing", "product-selection"]
 categories = ["office-productivity", "ai-app-development"]
 owners = ["Huster-LiShuangJia"]
-integrity = "sha512-fWV0T8znkDxSJsPItVXit4/HcRfjaFbqaWZLSiFs55c0+vnyJfWa/B7iI1TbJ0PmlpauKyb/elLRDQHql6Rw2A=="
+integrity = "sha512-kGK51bWmNWY1NbIJORDIZ7qiqBuUwipVa2KBaWXewSXAemH7o1dZlL+7N7AU+nhL3lchvZkLa3oA/WL+jB2byQ=="
 
 [[channels]]
 kind = "github"
